@@ -1,0 +1,43 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+}
+
+body {
+  font-family: Open Sans;
+
+}
+
+ul {
+  list-style: none;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-colum {
+  flex-direction: column;
+}
+
+.justify-content-sp-between {
+  justify-content: space-between;
+}
+
+.align-itmes-center {
+  align-items: center;
+}
+
+.gap-10 {
+  gap: 10px;
+}
+
+.bg-black {
+  background-color: black;
+  color: aliceblue;
+}
